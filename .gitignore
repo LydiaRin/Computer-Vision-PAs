@@ -1,6 +1,7 @@
 # Only the PAs are tracked here; everything else in this folder is ignored
 /*
 !/.gitignore
+!/README.md
 !/requirements.txt
 !/code-PA-1/
 !/code-PA-2/

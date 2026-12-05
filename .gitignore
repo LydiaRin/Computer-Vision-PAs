@@ -3,11 +3,11 @@
 !/.gitignore
 !/README.md
 !/requirements.txt
-!/code-PA-1/
-!/code-PA-2/
-!/code-PA-3/
-!/code-PA-4/
-!/code-PA-5/
+!/PA1-Canny-Edge-Detection/
+!/PA2-CNN-MNIST/
+!/PA3-Autoencoders-KNN/
+!/PA4-CNN-CIFAR10/
+!/PA5-Thresholding-Segmentation/
 
 # Report PDFs stay local
 *.pdf

@@ -1,0 +1,303 @@
+Torch device selected:  cpu
+Train set: Average loss: 0.7648, Accuracy: 43693/60000 (73%)
+
+
+Test set: Average loss: 0.0963, Accuracy: 9707/10000 (97%)
+
+Train set: Average loss: 0.0891, Accuracy: 58349/60000 (97%)
+
+
+Test set: Average loss: 0.0522, Accuracy: 9837/10000 (98%)
+
+Train set: Average loss: 0.0608, Accuracy: 58894/60000 (98%)
+
+
+Test set: Average loss: 0.0481, Accuracy: 9837/10000 (98%)
+
+Train set: Average loss: 0.0480, Accuracy: 59106/60000 (99%)
+
+
+Test set: Average loss: 0.0366, Accuracy: 9881/10000 (99%)
+
+Train set: Average loss: 0.0383, Accuracy: 59323/60000 (99%)
+
+
+Test set: Average loss: 0.0337, Accuracy: 9896/10000 (99%)
+
+Train set: Average loss: 0.0337, Accuracy: 59382/60000 (99%)
+
+
+Test set: Average loss: 0.0312, Accuracy: 9898/10000 (99%)
+
+Train set: Average loss: 0.0281, Accuracy: 59488/60000 (99%)
+
+
+Test set: Average loss: 0.0357, Accuracy: 9875/10000 (99%)
+
+Train set: Average loss: 0.0246, Accuracy: 59572/60000 (99%)
+
+
+Test set: Average loss: 0.0300, Accuracy: 9897/10000 (99%)
+
+Train set: Average loss: 0.0213, Accuracy: 59622/60000 (99%)
+
+
+Test set: Average loss: 0.0278, Accuracy: 9905/10000 (99%)
+
+Train set: Average loss: 0.0182, Accuracy: 59684/60000 (99%)
+
+
+Test set: Average loss: 0.0354, Accuracy: 9880/10000 (99%)
+
+Train set: Average loss: 0.0157, Accuracy: 59730/60000 (100%)
+
+
+Test set: Average loss: 0.0248, Accuracy: 9919/10000 (99%)
+
+Train set: Average loss: 0.0138, Accuracy: 59763/60000 (100%)
+
+
+Test set: Average loss: 0.0290, Accuracy: 9912/10000 (99%)
+
+Train set: Average loss: 0.0126, Accuracy: 59778/60000 (100%)
+
+
+Test set: Average loss: 0.0294, Accuracy: 9910/10000 (99%)
+
+Train set: Average loss: 0.0103, Accuracy: 59834/60000 (100%)
+
+
+Test set: Average loss: 0.0256, Accuracy: 9915/10000 (99%)
+
+Train set: Average loss: 0.0092, Accuracy: 59868/60000 (100%)
+
+
+Test set: Average loss: 0.0241, Accuracy: 9915/10000 (99%)
+
+Train set: Average loss: 0.0085, Accuracy: 59878/60000 (100%)
+
+
+Test set: Average loss: 0.0268, Accuracy: 9907/10000 (99%)
+
+Train set: Average loss: 0.0069, Accuracy: 59904/60000 (100%)
+
+
+Test set: Average loss: 0.0241, Accuracy: 9918/10000 (99%)
+
+Train set: Average loss: 0.0059, Accuracy: 59933/60000 (100%)
+
+
+Test set: Average loss: 0.0243, Accuracy: 9916/10000 (99%)
+
+Train set: Average loss: 0.0051, Accuracy: 59947/60000 (100%)
+
+
+Test set: Average loss: 0.0253, Accuracy: 9912/10000 (99%)
+
+Train set: Average loss: 0.0050, Accuracy: 59945/60000 (100%)
+
+
+Test set: Average loss: 0.0269, Accuracy: 9910/10000 (99%)
+
+Train set: Average loss: 0.0044, Accuracy: 59950/60000 (100%)
+
+
+Test set: Average loss: 0.0249, Accuracy: 9923/10000 (99%)
+
+Train set: Average loss: 0.0037, Accuracy: 59969/60000 (100%)
+
+
+Test set: Average loss: 0.0247, Accuracy: 9921/10000 (99%)
+
+Train set: Average loss: 0.0032, Accuracy: 59976/60000 (100%)
+
+
+Test set: Average loss: 0.0244, Accuracy: 9911/10000 (99%)
+
+Train set: Average loss: 0.0028, Accuracy: 59982/60000 (100%)
+
+
+Test set: Average loss: 0.0240, Accuracy: 9914/10000 (99%)
+
+Train set: Average loss: 0.0026, Accuracy: 59981/60000 (100%)
+
+
+Test set: Average loss: 0.0254, Accuracy: 9915/10000 (99%)
+
+Train set: Average loss: 0.0024, Accuracy: 59988/60000 (100%)
+
+
+Test set: Average loss: 0.0252, Accuracy: 9918/10000 (99%)
+
+Train set: Average loss: 0.0021, Accuracy: 59990/60000 (100%)
+
+
+Test set: Average loss: 0.0258, Accuracy: 9919/10000 (99%)
+
+Train set: Average loss: 0.0020, Accuracy: 59988/60000 (100%)
+
+
+Test set: Average loss: 0.0258, Accuracy: 9918/10000 (99%)
+
+Train set: Average loss: 0.0018, Accuracy: 59993/60000 (100%)
+
+
+Test set: Average loss: 0.0255, Accuracy: 9913/10000 (99%)
+
+Train set: Average loss: 0.0017, Accuracy: 59993/60000 (100%)
+
+
+Test set: Average loss: 0.0250, Accuracy: 9919/10000 (99%)
+
+Train set: Average loss: 0.0015, Accuracy: 59996/60000 (100%)
+
+
+Test set: Average loss: 0.0251, Accuracy: 9919/10000 (99%)
+
+Train set: Average loss: 0.0014, Accuracy: 59997/60000 (100%)
+
+
+Test set: Average loss: 0.0254, Accuracy: 9921/10000 (99%)
+
+Train set: Average loss: 0.0013, Accuracy: 59998/60000 (100%)
+
+
+Test set: Average loss: 0.0252, Accuracy: 9922/10000 (99%)
+
+Train set: Average loss: 0.0013, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0254, Accuracy: 9921/10000 (99%)
+
+Train set: Average loss: 0.0012, Accuracy: 59998/60000 (100%)
+
+
+Test set: Average loss: 0.0257, Accuracy: 9923/10000 (99%)
+
+Train set: Average loss: 0.0011, Accuracy: 59997/60000 (100%)
+
+
+Test set: Average loss: 0.0254, Accuracy: 9922/10000 (99%)
+
+Train set: Average loss: 0.0011, Accuracy: 59997/60000 (100%)
+
+
+Test set: Average loss: 0.0261, Accuracy: 9918/10000 (99%)
+
+Train set: Average loss: 0.0010, Accuracy: 59998/60000 (100%)
+
+
+Test set: Average loss: 0.0258, Accuracy: 9918/10000 (99%)
+
+Train set: Average loss: 0.0010, Accuracy: 59998/60000 (100%)
+
+
+Test set: Average loss: 0.0261, Accuracy: 9924/10000 (99%)
+
+Train set: Average loss: 0.0009, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0263, Accuracy: 9919/10000 (99%)
+
+Train set: Average loss: 0.0009, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0262, Accuracy: 9923/10000 (99%)
+
+Train set: Average loss: 0.0008, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0259, Accuracy: 9924/10000 (99%)
+
+Train set: Average loss: 0.0008, Accuracy: 59998/60000 (100%)
+
+
+Test set: Average loss: 0.0267, Accuracy: 9917/10000 (99%)
+
+Train set: Average loss: 0.0007, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0266, Accuracy: 9920/10000 (99%)
+
+Train set: Average loss: 0.0007, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0261, Accuracy: 9921/10000 (99%)
+
+Train set: Average loss: 0.0007, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0263, Accuracy: 9921/10000 (99%)
+
+Train set: Average loss: 0.0007, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0271, Accuracy: 9917/10000 (99%)
+
+Train set: Average loss: 0.0006, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0266, Accuracy: 9921/10000 (99%)
+
+Train set: Average loss: 0.0006, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0268, Accuracy: 9922/10000 (99%)
+
+Train set: Average loss: 0.0006, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0267, Accuracy: 9919/10000 (99%)
+
+Train set: Average loss: 0.0006, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0268, Accuracy: 9921/10000 (99%)
+
+Train set: Average loss: 0.0005, Accuracy: 60000/60000 (100%)
+
+
+Test set: Average loss: 0.0267, Accuracy: 9919/10000 (99%)
+
+Train set: Average loss: 0.0005, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0271, Accuracy: 9924/10000 (99%)
+
+Train set: Average loss: 0.0005, Accuracy: 59999/60000 (100%)
+
+
+Test set: Average loss: 0.0270, Accuracy: 9923/10000 (99%)
+
+Train set: Average loss: 0.0005, Accuracy: 60000/60000 (100%)
+
+
+Test set: Average loss: 0.0269, Accuracy: 9923/10000 (99%)
+
+Train set: Average loss: 0.0005, Accuracy: 60000/60000 (100%)
+
+
+Test set: Average loss: 0.0272, Accuracy: 9923/10000 (99%)
+
+Train set: Average loss: 0.0005, Accuracy: 60000/60000 (100%)
+
+
+Test set: Average loss: 0.0274, Accuracy: 9919/10000 (99%)
+
+Train set: Average loss: 0.0005, Accuracy: 60000/60000 (100%)
+
+
+Test set: Average loss: 0.0271, Accuracy: 9923/10000 (99%)
+
+Train set: Average loss: 0.0004, Accuracy: 60000/60000 (100%)
+
+
+Test set: Average loss: 0.0273, Accuracy: 9922/10000 (99%)
+
+Train set: Average loss: 0.0004, Accuracy: 60000/60000 (100%)
+
+
+Test set: Average loss: 0.0273, Accuracy: 9924/10000 (99%)
+
+accuracy is 99.24
+Training and evaluation finished

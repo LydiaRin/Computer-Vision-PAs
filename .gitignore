@@ -1,0 +1,19 @@
+# Only the PAs are tracked here; everything else in this folder is ignored
+/*
+!/.gitignore
+!/requirements.txt
+!/code-PA-1/
+!/code-PA-2/
+!/code-PA-3/
+!/code-PA-4/
+!/code-PA-5/
+
+# Report PDFs stay local
+*.pdf
+
+# Datasets are re-downloaded by the code (download=True)
+data/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/

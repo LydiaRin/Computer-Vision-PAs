@@ -1,0 +1,8 @@
+
+k = 1 : accuracy = 98.4%
+
+k = 3 : accuracy = 99.0%
+
+k = 5 : accuracy = 99.0%
+
+k = 7 : accuracy = 98.8%

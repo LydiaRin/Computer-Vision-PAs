@@ -1,0 +1,119 @@
+Tue Nov 10 16:26:53 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.105.08             Driver Version: 580.105.08     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla V100-PCIE-16GB           Off |   00000000:3B:00.0 Off |                    0 |
+| N/A   32C    P0             38W /  250W |       0MiB /  16384MiB |      1%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+CUDA available: True
+Torch device selected:  cuda
+/home/ly102249/pa3env/lib/python3.11/site-packages/torch/utils/data/dataloader.py:431: UserWarning: This DataLoader will create 4 worker processes in total. Our suggested max number of worker in current system is 1, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+
+Model: Fully-Connected Autoencoder
+/home/ly102249/pa3env/lib/python3.11/site-packages/torch/utils/data/dataloader.py:437: UserWarning: This DataLoader will create 4 worker processes in total. Our suggested max number of worker in current system is 1, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+
+Epoch 1: 
+Train set - Average loss = 0.0376
+Test set - Average loss = 0.0160
+
+Epoch 2: 
+Train set - Average loss = 0.0127
+Test set - Average loss = 0.0101
+
+Epoch 3: 
+Train set - Average loss = 0.0088
+Test set - Average loss = 0.0074
+
+Epoch 4: 
+Train set - Average loss = 0.0069
+Test set - Average loss = 0.0061
+
+Epoch 5: 
+Train set - Average loss = 0.0058
+Test set - Average loss = 0.0053
+
+Epoch 6: 
+Train set - Average loss = 0.0051
+Test set - Average loss = 0.0047
+
+Epoch 7: 
+Train set - Average loss = 0.0045
+Test set - Average loss = 0.0042
+
+Epoch 8: 
+Train set - Average loss = 0.0041
+Test set - Average loss = 0.0038
+
+Epoch 9: 
+Train set - Average loss = 0.0037
+Test set - Average loss = 0.0035
+
+Epoch 10: 
+Train set - Average loss = 0.0035
+Test set - Average loss = 0.0034
+
+Encoder => number of parameters: 233856
+Decoder => number of parameters: 234512
+Total parameters: 468368
+
+Model: Convolutional Autoencoder
+
+Epoch 1: 
+Train set - Average loss = 0.0213
+Test set - Average loss = 0.0122
+
+Epoch 2: 
+Train set - Average loss = 0.0111
+Test set - Average loss = 0.0099
+
+Epoch 3: 
+Train set - Average loss = 0.0096
+Test set - Average loss = 0.0088
+
+Epoch 4: 
+Train set - Average loss = 0.0087
+Test set - Average loss = 0.0082
+
+Epoch 5: 
+Train set - Average loss = 0.0082
+Test set - Average loss = 0.0078
+
+Epoch 6: 
+Train set - Average loss = 0.0078
+Test set - Average loss = 0.0074
+
+Epoch 7: 
+Train set - Average loss = 0.0075
+Test set - Average loss = 0.0071
+
+Epoch 8: 
+Train set - Average loss = 0.0072
+Test set - Average loss = 0.0069
+
+Epoch 9: 
+Train set - Average loss = 0.0070
+Test set - Average loss = 0.0068
+
+Epoch 10: 
+Train set - Average loss = 0.0068
+Test set - Average loss = 0.0065
+
+Encoder => number of parameters: 4800
+Decoder => number of parameters: 7089
+Total parameters: 11889
+Training and evaluation finished

@@ -1,0 +1,254 @@
+Torch device selected:  cuda
+
+=============================================================
+--------------------    Model: mode 1    -------------------- 
+
+Epoch 1:
+Train set: Average loss: 1.7275, Accuracy: 37.13%
+Test set: Average loss: 1.3282, Accuracy: 51.88%
+
+Epoch 2:
+Train set: Average loss: 1.2178, Accuracy: 56.68%
+Test set: Average loss: 1.0679, Accuracy: 61.60%
+
+Epoch 3:
+Train set: Average loss: 0.9886, Accuracy: 65.16%
+Test set: Average loss: 0.9665, Accuracy: 65.93%
+
+Epoch 4:
+Train set: Average loss: 0.8369, Accuracy: 70.74%
+Test set: Average loss: 0.8521, Accuracy: 70.75%
+
+Epoch 5:
+Train set: Average loss: 0.7286, Accuracy: 74.49%
+Test set: Average loss: 0.8432, Accuracy: 71.17%
+
+Epoch 6:
+Train set: Average loss: 0.6433, Accuracy: 77.71%
+Test set: Average loss: 0.8018, Accuracy: 73.00%
+
+Epoch 7:
+Train set: Average loss: 0.5656, Accuracy: 80.22%
+Test set: Average loss: 0.7682, Accuracy: 74.51%
+
+Epoch 8:
+Train set: Average loss: 0.4970, Accuracy: 82.65%
+Test set: Average loss: 0.7790, Accuracy: 74.63%
+
+Epoch 9:
+Train set: Average loss: 0.4360, Accuracy: 84.70%
+Test set: Average loss: 0.7875, Accuracy: 75.41%
+
+Epoch 10:
+Train set: Average loss: 0.3741, Accuracy: 86.72%
+Test set: Average loss: 0.8059, Accuracy: 75.16%
+
+Epoch 11:
+Train set: Average loss: 0.3151, Accuracy: 88.89%
+Test set: Average loss: 0.8519, Accuracy: 74.81%
+
+Epoch 12:
+Train set: Average loss: 0.2725, Accuracy: 90.25%
+Test set: Average loss: 0.9527, Accuracy: 73.97%
+
+Epoch 13:
+Train set: Average loss: 0.2273, Accuracy: 91.89%
+Test set: Average loss: 0.9438, Accuracy: 75.38%
+
+Epoch 14:
+Train set: Average loss: 0.1834, Accuracy: 93.50%
+Test set: Average loss: 0.9900, Accuracy: 76.08%
+
+Epoch 15:
+Train set: Average loss: 0.1599, Accuracy: 94.24%
+Test set: Average loss: 1.1696, Accuracy: 73.94%
+
+Epoch 16:
+Train set: Average loss: 0.1338, Accuracy: 95.23%
+Test set: Average loss: 1.2443, Accuracy: 76.09%
+
+Epoch 17:
+Train set: Average loss: 0.1295, Accuracy: 95.37%
+Test set: Average loss: 1.2543, Accuracy: 74.61%
+
+Epoch 18:
+Train set: Average loss: 0.1030, Accuracy: 96.38%
+Test set: Average loss: 1.2572, Accuracy: 74.87%
+
+Epoch 19:
+Train set: Average loss: 0.0797, Accuracy: 97.15%
+Test set: Average loss: 1.4154, Accuracy: 74.17%
+
+Epoch 20:
+Train set: Average loss: 0.0741, Accuracy: 97.38%
+Test set: Average loss: 1.4845, Accuracy: 75.71%
+
+Epoch 21:
+Train set: Average loss: 0.0947, Accuracy: 96.71%
+Test set: Average loss: 1.4478, Accuracy: 75.30%
+
+Epoch 22:
+Train set: Average loss: 0.0701, Accuracy: 97.58%
+Test set: Average loss: 1.5618, Accuracy: 74.38%
+
+Epoch 23:
+Train set: Average loss: 0.0886, Accuracy: 96.91%
+Test set: Average loss: 1.5316, Accuracy: 74.38%
+
+Epoch 24:
+Train set: Average loss: 0.0663, Accuracy: 97.61%
+Test set: Average loss: 1.5501, Accuracy: 75.04%
+
+Epoch 25:
+Train set: Average loss: 0.0442, Accuracy: 98.44%
+Test set: Average loss: 1.7901, Accuracy: 75.40%
+
+Epoch 26:
+Train set: Average loss: 0.0527, Accuracy: 98.21%
+Test set: Average loss: 1.6913, Accuracy: 75.37%
+
+Epoch 27:
+Train set: Average loss: 0.0480, Accuracy: 98.38%
+Test set: Average loss: 1.8254, Accuracy: 74.68%
+
+Epoch 28:
+Train set: Average loss: 0.0632, Accuracy: 97.80%
+Test set: Average loss: 1.7589, Accuracy: 75.57%
+
+Epoch 29:
+Train set: Average loss: 0.0485, Accuracy: 98.35%
+Test set: Average loss: 1.7806, Accuracy: 74.90%
+
+Epoch 30:
+Train set: Average loss: 0.0407, Accuracy: 98.61%
+Test set: Average loss: 1.8473, Accuracy: 75.45%
+
+Last epoch's accuracy is 75.45
+Training and evaluation finished
+Torch device selected:  cuda
+
+=============================================================
+--------------------    Model: mode 2    -------------------- 
+
+Epoch 1:
+Train set: Average loss: 2.3030, Accuracy: 9.92%
+Test set: Average loss: 2.3027, Accuracy: 10.00%
+
+Epoch 2:
+Train set: Average loss: 2.3028, Accuracy: 9.86%
+Test set: Average loss: 2.3028, Accuracy: 10.00%
+
+Epoch 3:
+Train set: Average loss: 2.3028, Accuracy: 9.76%
+Test set: Average loss: 2.3026, Accuracy: 10.00%
+
+Epoch 4:
+Train set: Average loss: 2.3028, Accuracy: 9.93%
+Test set: Average loss: 2.3024, Accuracy: 10.00%
+
+Epoch 5:
+Train set: Average loss: 2.2885, Accuracy: 12.31%
+Test set: Average loss: 2.1415, Accuracy: 19.90%
+
+Epoch 6:
+Train set: Average loss: 1.9051, Accuracy: 28.50%
+Test set: Average loss: 1.7499, Accuracy: 35.10%
+
+Epoch 7:
+Train set: Average loss: 1.6575, Accuracy: 38.04%
+Test set: Average loss: 1.5988, Accuracy: 40.79%
+
+Epoch 8:
+Train set: Average loss: 1.4417, Accuracy: 47.23%
+Test set: Average loss: 1.4059, Accuracy: 48.57%
+
+Epoch 9:
+Train set: Average loss: 1.2622, Accuracy: 54.54%
+Test set: Average loss: 1.1989, Accuracy: 56.29%
+
+Epoch 10:
+Train set: Average loss: 1.1135, Accuracy: 60.37%
+Test set: Average loss: 1.0433, Accuracy: 62.55%
+
+Epoch 11:
+Train set: Average loss: 0.9812, Accuracy: 65.07%
+Test set: Average loss: 1.0443, Accuracy: 62.93%
+
+Epoch 12:
+Train set: Average loss: 0.8659, Accuracy: 69.28%
+Test set: Average loss: 0.9307, Accuracy: 67.48%
+
+Epoch 13:
+Train set: Average loss: 0.7818, Accuracy: 72.36%
+Test set: Average loss: 0.8405, Accuracy: 70.38%
+
+Epoch 14:
+Train set: Average loss: 0.7039, Accuracy: 75.00%
+Test set: Average loss: 0.8004, Accuracy: 72.37%
+
+Epoch 15:
+Train set: Average loss: 0.6257, Accuracy: 77.72%
+Test set: Average loss: 0.7913, Accuracy: 73.27%
+
+Epoch 16:
+Train set: Average loss: 0.5597, Accuracy: 80.18%
+Test set: Average loss: 0.7463, Accuracy: 74.51%
+
+Epoch 17:
+Train set: Average loss: 0.4983, Accuracy: 82.36%
+Test set: Average loss: 0.7676, Accuracy: 74.71%
+
+Epoch 18:
+Train set: Average loss: 0.4401, Accuracy: 84.39%
+Test set: Average loss: 0.8033, Accuracy: 74.28%
+
+Epoch 19:
+Train set: Average loss: 0.3829, Accuracy: 86.26%
+Test set: Average loss: 0.8879, Accuracy: 73.45%
+
+Epoch 20:
+Train set: Average loss: 0.3270, Accuracy: 88.39%
+Test set: Average loss: 0.8370, Accuracy: 75.64%
+
+Epoch 21:
+Train set: Average loss: 0.2849, Accuracy: 89.91%
+Test set: Average loss: 0.9129, Accuracy: 74.33%
+
+Epoch 22:
+Train set: Average loss: 0.2502, Accuracy: 91.07%
+Test set: Average loss: 1.0482, Accuracy: 73.88%
+
+Epoch 23:
+Train set: Average loss: 0.2142, Accuracy: 92.31%
+Test set: Average loss: 1.0310, Accuracy: 74.96%
+
+Epoch 24:
+Train set: Average loss: 0.1946, Accuracy: 93.08%
+Test set: Average loss: 1.0299, Accuracy: 74.63%
+
+Epoch 25:
+Train set: Average loss: 0.1733, Accuracy: 93.83%
+Test set: Average loss: 1.0778, Accuracy: 74.84%
+
+Epoch 26:
+Train set: Average loss: 0.1581, Accuracy: 94.32%
+Test set: Average loss: 1.1906, Accuracy: 75.35%
+
+Epoch 27:
+Train set: Average loss: 0.1393, Accuracy: 95.22%
+Test set: Average loss: 1.1749, Accuracy: 74.63%
+
+Epoch 28:
+Train set: Average loss: 0.1153, Accuracy: 95.89%
+Test set: Average loss: 1.2224, Accuracy: 74.62%
+
+Epoch 29:
+Train set: Average loss: 0.1173, Accuracy: 95.83%
+Test set: Average loss: 1.2363, Accuracy: 75.18%
+
+Epoch 30:
+Train set: Average loss: 0.1118, Accuracy: 96.22%
+Test set: Average loss: 1.3518, Accuracy: 75.60%
+
+Last epoch's accuracy is 75.60
+Training and evaluation finished
